@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "meta": {
+    "pack_id": "aetheria_realms",
+    "title": "Chronicles of the Six Fractured Realms (Multi-Realm Demo WorldPack)",
+    "calendar_prefix": "AE ",
+    "start_year": 1400,
+    "years_per_tick": 1.0,
+    "mortal_lifespan": 110.0,
+    "forbidden_terms": ["Earth", "Wikipedia", "Plot Armor", "Game Master"],
+    "initial_clocks": {
+      "realm_stability": 64.0,
+      "border_threat": 38.0,
+      "civic_unrest": 30.0,
+      "fiscal_stress": 34.0,
+      "fold_instability": 42.0,
+      "reform_momentum": 36.0
+    }
+  },
+  "realms": [
+    {"id": "RLM-01-PRIME", "name": "Aetheria Prime", "natural_law": "Balanced gravity & resonance", "access_tier": "open", "discovered": true, "discovery_year": 0},
+    {"id": "RLM-02-CHRONO", "name": "Hourglass Drift", "natural_law": "Delayed causality & temporal sediment", "access_tier": "restricted", "discovered": true, "discovery_year": 600},
+    {"id": "RLM-03-VERDANT", "name": "Overgrowth Basin", "natural_law": "Hyper-adaptive living grafts", "access_tier": "restricted", "discovered": true, "discovery_year": 850},
+    {"id": "RLM-04-FORGE", "name": "Cinder Lattice", "natural_law": "High-potential directional plasma", "access_tier": "restricted", "discovered": true, "discovery_year": 980},
+    {"id": "RLM-05-MEMORY", "name": "Echo Archive", "natural_law": "Physicalized historical witnesses", "access_tier": "restricted", "discovered": true, "discovery_year": 1120},
+    {"id": "RLM-06-ZENITH", "name": "The Sixth Zenith", "natural_law": "Higher-dimensional planar projection", "access_tier": "sealed", "discovered": false, "discovery_year": 1475}
+  ],
+  "topology": [
+    {"id": "LOC-CAPITAL", "name": "Solvane Spire", "realm_id": "RLM-01-PRIME", "layer_type": "capital_citadel", "live_map_version": 1},
+    {"id": "LOC-HARBOR", "name": "Tidegate Port Seven", "realm_id": "RLM-01-PRIME", "layer_type": "portal_hub", "live_map_version": 1},
+    {"id": "LOC-CLIFF", "name": "Frostglass Bastion", "realm_id": "RLM-01-PRIME", "layer_type": "order_stronghold", "live_map_version": 1},
+    {"id": "LOC-TRENCH", "name": "Sunken Bronze Trench", "realm_id": "RLM-01-PRIME", "layer_type": "abyss_fold", "live_map_version": 1}
+  ],
+  "races": [
+    {"id": "RACE-HUMAN", "name": "Primeborn Human"},
+    {"id": "RACE-DRAGONKIN", "name": "Abyssal Dragonkin"},
+    {"id": "RACE-SKYKIN", "name": "Aerie Wing-Kin"},
+    {"id": "RACE-FORGEBORN", "name": "Clockwork Forgeborn"}
+  ],
+  "sapient_beast_clans": [
+    {"id": "CLAN-TRENCH-DRAGON", "name": "Court of the Abyssal Wyrms", "realm_id": "RLM-01-PRIME", "power": 78, "core_want": "Sovereignty over deep-sea rift lanes", "pact_terms": "Joint coastal defense in exchange for sanctuary"},
+    {"id": "CLAN-CLOUD-WHALE", "name": "Cloud-Whale Migration Council", "realm_id": "RLM-01-PRIME", "power": 72, "core_want": "Eradication of sky-poaching corsairs", "pact_terms": "Safe ballast harvesting in return for anti-poacher escorts"},
+    {"id": "CLAN-GLACIER-TITAN", "name": "Northern Ridge Titan Herd", "realm_id": "RLM-01-PRIME", "power": 70, "core_want": "Defend glacial lichen fields from outer blight", "pact_terms": "Winter truce & joint border watch"}
+  ],
+  "wild_species": [
+    {"id": "WILD-RIFT-STALKER", "name": "Phase-Spined Rift Stalker", "realm_id": "RLM-04-FORGE", "yield": "Conductive spine-alloy"},
+    {"id": "WILD-ECHO-MOTH", "name": "Glass-Winged Echo Moth", "realm_id": "RLM-05-MEMORY", "yield": "Memory-wax spores"}
+  ],
+  "pantheon_faiths": [
+    {"id": "DEITY-ROOT-ARCHITECT", "name": "The Silent First Principle", "tier": "cosmic_ceiling", "realm_id": "RLM-01-PRIME", "domain": "Source of all awakened laws", "direct_appearance": false, "miracle_cost": "Never appears directly"},
+    {"id": "DEITY-OUTER-ENTROPY", "name": "The Unraveling Tide", "tier": "cosmic_ceiling", "realm_id": "RLM-06-ZENITH", "domain": "Planar erosion & entropy", "direct_appearance": false, "miracle_cost": "Never appears directly"},
+    {"id": "FAITH-SOLAR-ORDER", "name": "Order of the Dawn Hospice", "tier": "major_faith", "realm_id": "RLM-01-PRIME", "domain": "Cross-species medicine & sanctuary oaths", "direct_appearance": false, "miracle_cost": "Political friction with secular courts"},
+    {"id": "FAITH-LANTERN-KEEPERS", "name": "Guild of Far Lanterns", "tier": "regional_god", "realm_id": "RLM-01-PRIME", "domain": "Rescue of rift-castaways & unrecorded drifters", "direct_appearance": true, "miracle_cost": "Clashes with border customs enforcement"}
+  ],
+  "factions": [
+    {"id": "FAC-CROWN", "name": "Solvane Commonwealth", "category": "empire_pillar", "power": 78, "wealth": 74, "legitimacy": 70},
+    {"id": "FAC-ORDER", "name": "Frostglass Martial Order", "category": "sect", "power": 68, "wealth": 58, "legitimacy": 72},
+    {"id": "FAC-CHURCH", "name": "Dawn Hospice Conclave", "category": "faith", "power": 70, "wealth": 68, "legitimacy": 76},
+    {"id": "FAC-GUILD", "name": "Tidegate Merchant Syndicate", "category": "megacorp", "power": 64, "wealth": 84, "legitimacy": 56},
+    {"id": "FAC-CORSAIR", "name": "Silver-Anchor Freebooter League", "category": "foreign_power", "power": 66, "wealth": 62, "legitimacy": 42},
+    {"id": "FAC-THEOCRACY", "name": "Ash-Spire Dominion", "category": "foreign_power", "power": 70, "wealth": 60, "legitimacy": 65}
+  ],
+  "shadow_triads": [
+    {"id": "SHD-ERRATA", "name": "The Errata Press", "fault_line": "Archivists preserving banned maps vs radicals leaking state secrets overnight"},
+    {"id": "SHD-EMPTYCHAIR", "name": "Court of Unpaid Debts", "fault_line": "Survivors praying for quiet justice vs extremists burning every guild hall"},
+    {"id": "SHD-PELTHUNT", "name": "Gilded Trophy Syndicate", "fault_line": "Honorable bounty hunters despising illegal sapient-clan poachers"}
+  ],
+  "diplomacy_edges": [
+    {"source": "FAC-CROWN", "target": "CLAN-TRENCH-DRAGON", "relation": "allied_pact", "trust": 0.72, "trade": 0.65},
+    {"source": "FAC-CROWN", "target": "CLAN-CLOUD-WHALE", "relation": "allied_pact", "trust": 0.70, "trade": 0.60},
+    {"source": "FAC-ORDER", "target": "CLAN-GLACIER-TITAN", "relation": "autonomous_ally", "trust": 0.66, "trade": 0.50},
+    {"source": "FAC-CROWN", "target": "FAC-CORSAIR", "relation": "armed_rivalry", "trust": 0.20, "trade": 0.45}
+  ],
+  "academia_craft": [
+    {"id": "ACAD-LIVEMAP", "name": "Dynamic Live-Map Versioning Protocol", "field": "Spatial Cartography", "progress": 45.0, "min_year": 1405, "world_effect": {"fold_instability": -4.0, "reform_momentum": 3.5}, "summary": "Standardizes rapid chart re-indexing after cross-realm cut-ins."},
+    {"id": "ACAD-ZENITH-SHIELD", "name": "Sixth-Zenith Planar Projection Ward", "field": "Cross-Realm Physics", "progress": 10.0, "min_year": 1475, "world_effect": {"fold_instability": -5.0, "realm_stability": 4.0}, "summary": "Mitigates higher-dimensional rejection storms following AE 1475 discovery."},
+    {"id": "ACAD-BACKLASH-MED", "name": "Resonance Backlash Clinical Atlas", "field": "Cross-Species Medicine", "progress": 30.0, "min_year": 1430, "world_effect": {"civic_unrest": -4.5, "realm_stability": 3.0}, "summary": "Reduces awakened-organ rejection across mortal and non-human populations."},
+    {"id": "ACAD-TIDAL-LOCK", "name": "Forty-Breath Tidal Window Customs Lock", "field": "Rift Engineering", "progress": 25.0, "min_year": 1500, "world_effect": {"fiscal_stress": -5.0, "reform_momentum": 3.0}, "summary": "Triples safe cross-realm cargo throughput and triggers merchant tariff wars."}
+  ],
+  "actors": [
+    {"id": "ACT-ROWAN", "name": "Rowan Vance", "faction_id": "FAC-ORDER", "location_id": "LOC-CLIFF", "race": "Primeborn Human", "track": "martial", "power_tier": 2, "age": 29, "core_protected": true, "personal_goal": "Protect ordinary travelers without losing humanity to apex power", "offscreen_project": "Testing rift-forged alloy blades along border trenches"},
+    {"id": "ACT-SERAPHINA", "name": "Lady Seraphina Vale", "faction_id": "FAC-ORDER", "location_id": "LOC-CLIFF", "race": "Primeborn Human", "track": "arcane", "power_tier": 5, "age": 320, "core_protected": true, "personal_goal": "Hold the northern rift without letting the Order fracture from within", "offscreen_project": "Inspecting ancient anchor pylons along the coastal fault"},
+    {"id": "ACT-ALDRIC", "name": "Aldric Thorne", "faction_id": "FAC-ORDER", "location_id": "LOC-CLIFF", "race": "Primeborn Human", "track": "martial", "power_tier": 4, "age": 95, "personal_goal": "Keep the Order solvent and independent from Crown seizure", "offscreen_project": "Auditing border apothecary quotas and guild tariffs"},
+    {"id": "ACT-LYRA", "name": "Lyra Voss", "faction_id": "FAC-ORDER", "location_id": "LOC-HARBOR", "race": "Primeborn Human", "track": "martial", "power_tier": 4, "age": 82, "personal_goal": "Enforce strict frontier discipline", "offscreen_project": "Leading rift-patrol sweeps against freebooter smugglers"},
+    {"id": "ACT-CASSIAN", "name": "Cassian Greer", "faction_id": "FAC-GUILD", "location_id": "LOC-HARBOR", "race": "Primeborn Human", "track": "arcane", "power_tier": 3, "age": 64, "personal_goal": "Privatize cross-realm relay licenses through merchant capital", "offscreen_project": "Brokering covert high-grade relic futures"},
+    {"id": "ACT-MIRABEL", "name": "Mirabel Solis", "faction_id": "FAC-CHURCH", "location_id": "LOC-CAPITAL", "race": "Aerie Wing-Kin", "track": "arcane", "power_tier": 3, "age": 54, "personal_goal": "Document hidden backlash cases and safeguard half-buried testimony", "offscreen_project": "Running mobile clinics in outer-ring refugee wards"}
+  ],
+  "social_edges": [
+    {"id": "SOC-ROWAN-SERAPHINA", "pair": ["ACT-ROWAN", "ACT-SERAPHINA"], "kind": "mentor_bond", "trust": 0.72, "friction": 0.26, "shared_memories": ["First ascent of Frostglass steps"]},
+    {"id": "SOC-ROWAN-MIRABEL", "pair": ["ACT-ROWAN", "ACT-MIRABEL"], "kind": "sworn_kinship", "trust": 0.78, "friction": 0.14, "shared_memories": ["Kept clinic watch during winter rift fever"]},
+    {"id": "SOC-ROWAN-ALDRIC", "pair": ["ACT-ROWAN", "ACT-ALDRIC"], "kind": "complex_rival", "trust": 0.56, "friction": 0.38, "shared_memories": ["Co-signed border supply ledgers"]},
+    {"id": "SOC-ALDRIC-LYRA", "pair": ["ACT-ALDRIC", "ACT-LYRA"], "kind": "sworn_kinship", "trust": 0.74, "friction": 0.18, "shared_memories": ["Twin pillars guarding Order autonomy"]},
+    {"id": "SOC-MIRABEL-CASSIAN", "pair": ["ACT-MIRABEL", "ACT-CASSIAN"], "kind": "complex_rival", "trust": 0.25, "friction": 0.70, "shared_memories": ["Mirabel caught forged manifest seals"]},
+    {"id": "SOC-SERAPHINA-ALDRIC", "pair": ["ACT-SERAPHINA", "ACT-ALDRIC"], "kind": "sect_trust", "trust": 0.78, "friction": 0.18, "shared_memories": ["Entrusted stewardship of the Order"]}
+  ],
+  "epistemic_propositions": [
+    {"id": "PROP-SMUGGLE-LEDGER", "topic": "Cassian Greer is quietly funneling restricted relic reagents to foreign freebooters", "world_truth": "Cassian trades restricted catalysts via Tidegate shell charters.", "min_year": 1405, "active": true, "character_states": {"ACT-CASSIAN": "knows", "ACT-MIRABEL": "suspects", "ACT-ROWAN": "blind_to", "ACT-ALDRIC": "blind_to"}},
+    {"id": "PROP-LYRA-SURVIVED", "topic": "Lyra Voss survived the cliff collapse and was pulled into the Hourglass Drift", "world_truth": "Presumed dead by everyone, Lyra lives in another realm and will eventually return.", "target_actor": "ACT-LYRA", "min_year": 1445, "active": false, "character_states": {"ACT-ROWAN": "false_belief", "ACT-SERAPHINA": "false_belief", "ACT-ALDRIC": "false_belief", "ACT-MIRABEL": "false_belief"}}
+  ],
+  "attractor_fuses": [
+    {
+      "id": "FUSE-01-TRIAL", "title": "The Coastal Rift Trial & Broken Seal", "min_year": 1420,
+      "required_alive": ["ACT-ROWAN", "ACT-SERAPHINA"], "trigger_tension": 35.0, "tension_rate": 10.0,
+      "summary": "A sudden coastal breach forces mentor and disciple into a desperate joint stand.",
+      "open_slots": [{"slot_id": "breach_culprit", "prompt": "External power exploiting the coastal rift breach", "pool": ["FAC-CORSAIR", "FAC-THEOCRACY", "FAC-GUILD"]}],
+      "consequences": {"clock_deltas": {"fold_instability": 8.0, "border_threat": 6.0}}
+    },
+    {
+      "id": "FUSE-02-CLIFF-SCHISM", "title": "Frostglass Cliff Schism — Lyra Falls Through the Rift", "min_year": 1448,
+      "requires_fuses": ["FUSE-01-TRIAL"], "required_alive": ["ACT-ROWAN", "ACT-LYRA"],
+      "trigger_tension": 40.0, "tension_rate": 11.0,
+      "summary": "Sabotaged catalysts spark a tragic clash on the ridge; Lyra vanishes into a torn planar membrane.",
+      "open_slots": [{"slot_id": "secret_instigator", "prompt": "Hidden hand supplying the sabotaged catalyst", "pool": ["ACT-CASSIAN", "FAC-THEOCRACY", "FAC-GUILD"]}],
+      "consequences": {"actor_status": {"ACT-LYRA": "missing"}, "activate_propositions": ["PROP-LYRA-SURVIVED"], "clock_deltas": {"realm_stability": -6.0}}
+    },
+    {
+      "id": "FUSE-03-CONCLAVE", "title": "Grand Conclave of Six Realms — New Covenant or Rupture", "min_year": 1510,
+      "requires_fuses": ["FUSE-02-CLIFF-SCHISM"], "required_alive": ["ACT-ROWAN"],
+      "trigger_tension": 42.0, "tension_rate": 12.0,
+      "summary": "Crown, Orders, Guilds and Sapient Beast Clans convene after the Sixth Zenith shocks to rewrite realm law.",
+      "open_slots": [{"slot_id": "deciding_broker", "prompt": "Unexpected mediator breaking the Conclave deadlock", "pool": ["ACT-MIRABEL", "ACT-ALDRIC", "CLAN-TRENCH-DRAGON"]}],
+      "consequences": {"clock_deltas": {"reform_momentum": 10.0}}
+    }
+  ],
+  "heritage_debts": [
+    {"id": "HER-SUNKEN-PACT", "min_year": 1412, "title": "Centuries-Old Sunken Trench Salvage Debt", "actors": ["ACT-SERAPHINA"], "factions": ["FAC-ORDER", "FAC-CROWN"], "unresolved_debt": "Heirs of fallen vanguard squads still demand transparency over the sealed trench vault."}
+  ],
+  "emergent_grammar": {
+    "god_prefixes": ["Frostbound", "Lantern", "Cinder", "Hollow", "Tide-Worn", "Star-Chart"],
+    "god_titles": ["Keeper", "Bell-Warden", "Shepherd", "Witness", "Artificer"],
+    "friend_surnames": ["Kael", "Maren", "Dorn", "Sora", "Orin", "Talia", "Bram", "Nyx"],
+    "friend_epithets": ["Iron-Anvil", "Deep-Chart", "Ash-Brew", "Gale-Wing", "Rift-Stitch", "Quiet-Bell"]
+  },
+  "black_swan_seeds": [
+    {"title": "Lost Cloud-Whale pod crushes a ten-year assassination staging ground", "summary": "Low-altitude thermal gliding scatters covert blades and drops an encrypted cipher right into a harbor runner's lap."},
+    {"title": "Tipsy Errata Press typesetter swaps one rune and cancels rival arrest warrants", "summary": "Two conflicting capital edicts collide at customs, saving an entire border survey crew."},
+    {"title": "Smuggled rift-eggs hatch at customs and imprint on the inspector's boots", "summary": "Twelve rare hatchlings blow open a syndicate smuggling ring live on the dockside floor."},
+    {"title": "Time-lost clerk returns a century late as the sole legal heir to a forgotten vein", "summary": "Half a day lost in Hourglass Drift mist turns a worthless deed into the realm's hottest charter."}
+  ]
+}

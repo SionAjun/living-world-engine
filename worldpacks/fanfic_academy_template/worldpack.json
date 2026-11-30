@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0.0",
+  "meta": {
+    "pack_id": "fanfic_academy_template",
+    "title": "Starfall Academy & Shadow Guilds — Quick Fanfic / Game WorldPack Template",
+    "calendar_prefix": "Term ",
+    "start_year": 1,
+    "years_per_tick": 0.25,
+    "mortal_lifespan": 90.0,
+    "forbidden_terms": ["Meta Spoiler"],
+    "initial_clocks": {
+      "realm_stability": 68.0,
+      "border_threat": 30.0,
+      "civic_unrest": 25.0,
+      "fiscal_stress": 28.0,
+      "fold_instability": 35.0,
+      "reform_momentum": 45.0
+    }
+  },
+  "realms": [
+    {"id": "RLM-CAMPUS", "name": "Starfall Floating City", "natural_law": "Aether resonance & dueling accords", "access_tier": "open", "discovered": true, "discovery_year": 0},
+    {"id": "RLM-MIRROR", "name": "Inverted Mirror Labyrinth", "natural_law": "Memory echo & reversed time", "access_tier": "restricted", "discovered": false, "discovery_year": 10}
+  ],
+  "topology": [
+    {"id": "LOC-ACADEMY", "name": "Grand Observatory Campus", "realm_id": "RLM-CAMPUS", "layer_type": "academy", "live_map_version": 1},
+    {"id": "LOC-UNDERCITY", "name": "Clockwork Undercity", "realm_id": "RLM-CAMPUS", "layer_type": "undercity", "live_map_version": 1}
+  ],
+  "races": [
+    {"id": "RACE-MORTAL", "name": "Citizen"},
+    {"id": "RACE-SPIRIT", "name": "Spirit-Kin"}
+  ],
+  "sapient_beast_clans": [
+    {"id": "CLAN-OWL", "name": "Library Owl-Kin Conclave", "realm_id": "RLM-CAMPUS", "power": 62, "core_want": "Guard forbidden archives from student factions", "pact_terms": "Archive access in exchange for zero-theft oath"}
+  ],
+  "wild_species": [
+    {"id": "WILD-AETHER-FOX", "name": "Prism Tail Fox", "realm_id": "RLM-MIRROR", "yield": "Prism dust"}
+  ],
+  "pantheon_faiths": [
+    {"id": "DEITY-FOUNDER", "name": "The Unspoken Architect", "tier": "cosmic_ceiling", "realm_id": "RLM-CAMPUS", "domain": "World axiom", "direct_appearance": false},
+    {"id": "FAITH-BELL", "name": "Chime Keepers", "tier": "regional_god", "realm_id": "RLM-CAMPUS", "domain": "Campus sanctuary & truce bells", "direct_appearance": true}
+  ],
+  "factions": [
+    {"id": "FAC-COUNCIL", "name": "Student Council", "category": "empire_pillar", "power": 70, "wealth": 65, "legitimacy": 75},
+    {"id": "FAC-LAB", "name": "Alchemical Research Union", "category": "sect", "power": 64, "wealth": 74, "legitimacy": 62},
+    {"id": "FAC-OUTSIDERS", "name": "Rival Citadel Delegation", "category": "foreign_power", "power": 66, "wealth": 68, "legitimacy": 58}
+  ],
+  "shadow_triads": [
+    {"id": "SHD-WHISPER", "name": "Midnight Rumor Society", "fault_line": "Whistleblowers exposing corruption vs chaos pranksters"}
+  ],
+  "diplomacy_edges": [
+    {"source": "FAC-COUNCIL", "target": "CLAN-OWL", "relation": "allied_pact", "trust": 0.72, "trade": 0.50},
+    {"source": "FAC-COUNCIL", "target": "FAC-OUTSIDERS", "relation": "armed_rivalry", "trust": 0.30, "trade": 0.40}
+  ],
+  "academia_craft": [
+    {"id": "ACAD-MIRROR-KEY", "name": "Stable Mirror-Gate Resonance Key", "field": "Aether Craft", "progress": 35.0, "min_year": 3, "world_effect": {"reform_momentum": 6.0}, "summary": "Allows safe expedition dives into the Mirror Labyrinth."}
+  ],
+  "actors": [
+    {"id": "CHAR-PROTAG", "name": "Ren Akatsuki", "faction_id": "FAC-COUNCIL", "location_id": "LOC-ACADEMY", "race": "Citizen", "track": "martial", "power_tier": 2, "age": 19, "core_protected": true, "personal_goal": "Uncover what vanished during the previous tournament", "offscreen_project": "Mapping closed clocktower corridors"},
+    {"id": "CHAR-RIVAL", "name": "Kira Sterling", "faction_id": "FAC-LAB", "location_id": "LOC-ACADEMY", "race": "Citizen", "track": "arcane", "power_tier": 3, "age": 20, "personal_goal": "Win the grand fellowship without selling out the Lab", "offscreen_project": "Testing unstable resonance formulas"},
+    {"id": "CHAR-MENTOR", "name": "Professor Elena Ward", "faction_id": "FAC-COUNCIL", "location_id": "LOC-ACADEMY", "race": "Spirit-Kin", "track": "arcane", "power_tier": 5, "age": 48, "core_protected": true, "personal_goal": "Keep the Mirror Labyrinth sealed until students are ready", "offscreen_project": "Negotiating truce terms with Owl-Kin elders"},
+    {"id": "CHAR-MISSING", "name": "Sora Lin", "faction_id": "FAC-LAB", "location_id": "LOC-UNDERCITY", "race": "Citizen", "track": "martial", "power_tier": 3, "age": 21, "status": "missing", "personal_goal": "Escape the Mirror Labyrinth with proof of sabotage", "offscreen_project": "Surviving inside the Mirror Labyrinth"}
+  ],
+  "social_edges": [
+    {"id": "SOC-REN-KIRA", "pair": ["CHAR-PROTAG", "CHAR-RIVAL"], "kind": "complex_rival", "trust": 0.58, "friction": 0.44, "shared_memories": ["First duel under the observatory dome"]},
+    {"id": "SOC-REN-ELENA", "pair": ["CHAR-PROTAG", "CHAR-MENTOR"], "kind": "mentor_bond", "trust": 0.78, "friction": 0.16, "shared_memories": ["Late-night archive detention"]},
+    {"id": "SOC-KIRA-ELENA", "pair": ["CHAR-RIVAL", "CHAR-MENTOR"], "kind": "sect_trust", "trust": 0.65, "friction": 0.25, "shared_memories": ["Thesis review debate"]}
+  ],
+  "epistemic_propositions": [
+    {"id": "PROP-SORA-ALIVE", "topic": "Sora Lin is trapped alive inside the Inverted Mirror Labyrinth", "world_truth": "Sora fell into a hidden gate during a rigged experiment.", "target_actor": "CHAR-MISSING", "min_year": 1, "active": true, "character_states": {"CHAR-PROTAG": "suspects", "CHAR-RIVAL": "false_belief", "CHAR-MENTOR": "knows"}}
+  ],
+  "attractor_fuses": [
+    {
+      "id": "FUSE-TOURNAMENT", "title": "The Autumn Grand Tournament — Sabotage Revealed", "min_year": 4,
+      "required_alive": ["CHAR-PROTAG", "CHAR-RIVAL"], "trigger_tension": 30.0, "tension_rate": 10.0,
+      "summary": "An arena malfunction exposes covert interference from an unexpected faction.",
+      "open_slots": [{"slot_id": "saboteur", "prompt": "Who tampered with the tournament resonance pillar?", "pool": ["FAC-LAB", "FAC-OUTSIDERS", "SHD-WHISPER"]}],
+      "consequences": {"clock_deltas": {"fold_instability": 12.0, "civic_unrest": 8.0}}
+    }
+  ],
+  "heritage_debts": [],
+  "emergent_grammar": {},
+  "black_swan_seeds": [
+    {"title": "Runaway alchemy familiar eats the sealed disciplinary ballot box", "summary": "A glowing prism fox barges into the Council hall, triggering an unplanned snap vote."}
+  ]
+}

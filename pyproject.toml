@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "living-world-engine"
+version = "1.0.0"
+description = "Schema-first emergent multiverse & narrative simulation engine powered by Nested-GEV discrete choice, Fréchet black swans, NetworkX social/diplomacy graphs, 3-layer epistemic rumors, causal backbite, and 9-table SQLite story sifting."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "SionAjun" }]
+keywords = [
+    "worldbuilding",
+    "narrative-engine",
+    "emergent-narrative",
+    "story-sifting",
+    "simulation",
+    "fanfiction",
+    "game-design",
+    "gev",
+    "networkx",
+    "sqlite",
+]
+dependencies = [
+    "numpy>=1.26",
+    "networkx>=3.2",
+    "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+lwe = "living_world_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

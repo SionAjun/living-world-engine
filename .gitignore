@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+runs/
+*.sqlite
+*.sqlite3
+.pytest_cache/
+.DS_Store
+Thumbs.db
